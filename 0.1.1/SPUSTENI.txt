@@ -1,0 +1,5 @@
+StartPage Manager 0.1.1 – vývojová verze
+Rozbalte celý ZIP do E:\Projekty\Startpagemanager a otevřete index.html v Opeře.
+Změny se ukládají do místního úložiště prohlížeče (nikoli do HTML). Pro přenos a zálohu používejte Export a Import JSON. Prohlížeč může při vymazání dat konfiguraci odstranit. Otevření z jiné cesty či jiného profilu může používat jiné úložiště. Volba nového okna je realizována standardním target=_blank; prohlížeč rozhoduje mezi kartou a oknem.
+Původních 62 odkazů je na stránce Domů, ostatní stránky jsou prázdné. Úprava odkazů umožňuje jejich přesun mezi stránkami. V režimu Upravit odkazy přetahujte přímo tlačítka. Přetažením na jiné tlačítko stejné velikosti změníte pořadí (levá či pravá polovina cíle určuje vložení před či za). Přetažením na název jiné stránky v horní liště odkaz přesunete. Před aktualizací proveďte Export; nahraďte soubory na stávající cestě, aby zůstalo zachováno místní úložiště.
+Tato verze není instalátor ani dokončená testovaná distribuční verze.
