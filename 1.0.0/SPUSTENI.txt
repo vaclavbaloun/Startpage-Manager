@@ -1,0 +1,5 @@
+StartPage Manager 1.0.0 – veřejná distribuční verze
+
+Otevřete index.html nebo sestavte instalátor pomocí Inno Setup 6 (StartPageManager-1.0.1.iss, Ctrl+F9). Výstup je ve složce Output.
+Nová konfigurace obsahuje pouze prázdnou stránku Domů. Existující konfigurace v prohlížeči se zachovává, pokud je dostupná pod stejnou cestou a profilem. Před aktualizací proveďte Export JSON.
+Nastavení startovací stránky je asistované. V režimu Upravit odkazy lze přetahovat odkazy stejné velikosti a přesouvat je na jiné stránky.
